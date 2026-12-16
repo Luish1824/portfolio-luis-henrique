@@ -1,198 +1,424 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Conheça os projetos desenvolvidos por Luis Henrique durante sua formação em desenvolvimento de software.">
+
     <link rel="stylesheet" href="../css/style.css">
+
     <title>Projetos | Luis Henrique</title>
 </head>
+
 <body>
 
-    <div class="perfil">
-        <img src="../assets/images/perfil.jpeg" alt="Foto de perfil de Luis Henrique">
+    <!-- PERFIL -->
+    <header class="perfil">
+
+        <img src="../assets/images/perfil.jpeg"
+             alt="Foto de perfil de Luis Henrique">
+
         <h1>Luis Henrique</h1>
-        <p>Desenvolvedor Front-end no Programa Trilhas</p>
-    </div>
+
+        <p>Desenvolvedor Front-end em formação</p>
+
+    </header>
+
 
     <main class="conteiner">
-        <section class="projetos-grid" aria-label="Projetos desenvolvidos">
 
-            <!-- Projeto 1: Gerenciador de Games -->
-            <article class="projetos-card">
+        <section class="projetos-secao">
 
-                <a href="../assets/images/gerenciador-games.png"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Ampliar imagem do Gerenciador de Games">
+            <!-- APRESENTAÇÃO -->
+            <header class="projetos-intro">
 
-                    <img src="../assets/images/gerenciador-games.png"
-                         alt="Imagem do Sistema Gerenciador de Games">
-                </a>
+                <span class="projetos-label">MEU PORTFÓLIO</span>
 
-                <div class="projeto-conteudo">
+                <h1>Meus projetos</h1>
 
-                    <h2>Sistema Gerenciador de Games</h2>
+                <p>
+                    Conheça alguns dos projetos e experiências que
+                    desenvolvi durante minha trajetória de aprendizado
+                    em desenvolvimento de software.
+                </p>
 
-                    <p>
-                        Sistema desenvolvido em Node.js para gerenciamento
-                        de equipes de eSports. Permite cadastrar e remover
-                        jogadores, consultar integrantes, atualizar pontuações
-                        e calcular a média da equipe.
-                    </p>
+            </header>
 
-                    <p class="projeto-tecnologias">
-                        <strong>Tecnologias:</strong> JavaScript (ES6+),
-                        Node.js e prompt-sync.
-                    </p>
 
-                    <span class="projeto-participacao">
-                        Projeto individual · Programa Trilhas
-                    </span>
+            <!-- GRADE DE PROJETOS -->
+            <section class="projetos-grid"
+                     aria-label="Projetos desenvolvidos">
 
-                    <span class="projeto-status">
-                        Em desenvolvimento
-                    </span>
 
-                    <a class="projeto-link"
-                       href="https://github.com/Luish1824/Sistema-Gerenciador-de-Games"
+                <!-- ==================================
+                     PROJETO: GERENCIADOR DE GAMES
+                =================================== -->
+
+                <article class="projetos-card">
+
+                    <a href="../assets/images/gerenciador-games.png"
                        target="_blank"
-                       rel="noopener noreferrer">
-                        Acessar repositório &rarr;
+                       rel="noopener noreferrer"
+                       aria-label="Ampliar imagem do Gerenciador de Games">
+
+                        <img class="projeto-imagem"
+                             src="../assets/images/gerenciador-games.png"
+                             alt="Sistema Gerenciador de Games">
+
                     </a>
 
-                </div>
-            </article>
+
+                    <div class="projeto-conteudo">
+
+                        <div class="projeto-cabecalho">
+
+                            <span class="projeto-categoria">
+                                Back-end
+                            </span>
+
+                            <span class="projeto-status status-concluido">
+                                Concluído
+                            </span>
+
+                        </div>
 
 
-            <!-- Projeto 2: Formulário de Inscrição -->
-            <article class="projetos-card">
+                        <h2>Sistema Gerenciador de Games</h2>
 
-                <a href="../assets/images/formulario-inscricao.web.png"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Ampliar imagem do Formulário de Inscrição">
 
-                    <img src="../assets/images/formulario-inscricao.web.png"
-                         alt="Captura de tela do Formulário de Inscrição">
-                </a>
+                        <p class="projeto-descricao">
+                            Aplicação em linha de comando desenvolvida
+                            com Node.js para administrar equipes de
+                            eSports, permitindo organizar jogadores
+                            e acompanhar o desempenho da equipe.
+                        </p>
 
-                <div class="projeto-conteudo">
 
-                    <h2>Formulário de Inscrição</h2>
+                        <div class="projeto-funcionalidades">
 
-                    <p>
-                        Interface responsiva de inscrição para o Programa
-                        Trilhas Inova, desenvolvida em dupla. Possui máscaras
-                        automáticas para CPF e telefone, validação de dados,
-                        mensagens de erro personalizadas e feedback visual.
-                    </p>
+                            <h3>Principais funcionalidades</h3>
 
-                    <p class="projeto-tecnologias">
-                        <strong>Tecnologias:</strong> HTML5, CSS3,
-                        JavaScript e SVG.
-                    </p>
+                            <ul>
+                                <li>Cadastro e remoção de jogadores.</li>
+                                <li>Consulta e busca de integrantes.</li>
+                                <li>Atualização de pontuações.</li>
+                                <li>Cálculo da média de desempenho da equipe.</li>
+                            </ul>
 
-                    <span class="projeto-participacao">
-                        Projeto desenvolvido em dupla · Desafio 02
-                    </span>
+                        </div>
 
-                    <a class="projeto-link"
-                       href="https://github.com/geisedmedeiros-web/desafio2"
+
+                        <div class="projeto-tecnologias">
+
+                            <h3>Tecnologias</h3>
+
+                            <div class="tecnologias-lista">
+
+                                <span>JavaScript ES6+</span>
+                                <span>Node.js</span>
+                                <span>prompt-sync</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="projeto-rodape">
+
+                            <span class="projeto-participacao">
+                                Projeto individual · Programa Trilhas
+                            </span>
+
+                            <a class="projeto-link"
+                               href="https://github.com/Luish1824/Sistema-Gerenciador-de-Games"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                Ver repositório ↗
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ==================================
+                     PROJETO: FORMULÁRIO DE INSCRIÇÃO
+                =================================== -->
+
+                <article class="projetos-card">
+
+                    <a href="../assets/images/formulario-inscricao.web.png"
                        target="_blank"
-                       rel="noopener noreferrer">
-                        Acessar repositório &rarr;
+                       rel="noopener noreferrer"
+                       aria-label="Ampliar imagem do Formulário de Inscrição">
+
+                        <img class="projeto-imagem"
+                             src="../assets/images/formulario-inscricao.web.png"
+                             alt="Interface do Formulário de Inscrição">
+
                     </a>
 
-                </div>
-            </article>
+
+                    <div class="projeto-conteudo">
+
+                        <div class="projeto-cabecalho">
+
+                            <span class="projeto-categoria">
+                                Front-end
+                            </span>
+
+                            <span class="projeto-status status-concluido">
+                                Concluído
+                            </span>
+
+                        </div>
 
 
-            <!-- Projeto 3: Acervo -->
-            <article class="projetos-card">
+                        <h2>Formulário de Inscrição</h2>
 
-                <a href="../assets/images/sistema-acervo.png"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Ampliar imagem do Sistema Acervo">
 
-                    <img src="../assets/images/sistema-acervo.png"
-                         alt="Tela inicial do sistema DataBrain Acervo, plataforma de gerenciamento de bibliotecas escolares">
-                </a>
+                        <p class="projeto-descricao">
+                            Interface responsiva desenvolvida para
+                            o Programa Trilhas Inova, com foco na
+                            experiência do usuário, validação de
+                            informações e facilidade de preenchimento.
+                        </p>
 
-                <div class="projeto-conteudo">
 
-                    <h2>Acervo — Sistema de Gerenciamento de Bibliotecas</h2>
+                        <div class="projeto-funcionalidades">
 
-                    <p>
-                        Sistema desenvolvido para modernizar e organizar
-                        a gestão de bibliotecas escolares, reduzindo
-                        processos manuais, facilitando o trabalho dos
-                        bibliotecários e ampliando o acesso dos alunos
-                        à leitura.
-                    </p>
+                            <h3>Principais funcionalidades</h3>
 
-                    <h3>Principais funcionalidades</h3>
+                            <ul>
+                                <li>Máscaras automáticas para CPF e telefone.</li>
+                                <li>Validação dos dados dos participantes.</li>
+                                <li>Mensagens personalizadas de erro.</li>
+                                <li>Feedback visual durante o preenchimento.</li>
+                                <li>Layout responsivo.</li>
+                            </ul>
 
-                    <ul>
-                        <li>
-                            <strong>Administrador:</strong>
-                            gerenciamento de escolas e bibliotecários,
-                            com monitoramento da quantidade de escolas,
-                            bibliotecários, alunos e empréstimos.
-                        </li>
+                        </div>
 
-                        <li>
-                            <strong>Bibliotecário:</strong>
-                            cadastro, edição e exclusão de alunos e livros,
-                            registro de empréstimos, suspensões e devoluções,
-                            além do histórico de empréstimos.
-                        </li>
 
-                        <li>
-                            <strong>Aluno:</strong>
-                            consulta ao histórico de livros e empréstimos,
-                            solicitação de devoluções e prorrogação de prazos.
-                        </li>
-                    </ul>
+                        <div class="projeto-tecnologias">
 
-                    <p class="projeto-tecnologias">
-                        <strong>Tecnologias:</strong>
-                        React, TypeScript, Vite, CSS, PostgreSQL e Prisma ORM.
-                    </p>
+                            <h3>Tecnologias</h3>
 
-                    <span class="projeto-participacao">
-                        Desenvolvimento colaborativo · Front-end e Back-end
-                    </span>
+                            <div class="tecnologias-lista">
 
-                    <span class="projeto-status">
-                        Sistema temporariamente indisponível · Repositório privado
-                    </span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>SVG</span>
 
-                </div>
-            </article>
+                            </div>
+
+                        </div>
+
+
+                        <div class="projeto-rodape">
+
+                            <span class="projeto-participacao">
+                                Desenvolvimento em dupla · Desafio 02
+                            </span>
+
+                            <a class="projeto-link"
+                               href="https://github.com/geisedmedeiros-web/desafio2"
+                               target="_blank"
+                               rel="noopener noreferrer">
+
+                                Ver repositório ↗
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- ==================================
+                     PROJETO: DATABRAIN ACERVO
+                =================================== -->
+
+                <article class="projetos-card">
+
+                    <a href="../assets/images/sistema-acervo.png"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Ampliar imagem do DataBrain Acervo">
+
+                        <img class="projeto-imagem"
+                             src="../assets/images/sistema-acervo.png"
+                             alt="Interface do sistema DataBrain Acervo">
+
+                    </a>
+
+
+                    <div class="projeto-conteudo">
+
+                        <div class="projeto-cabecalho">
+
+                            <span class="projeto-categoria">
+                                Full Stack
+                            </span>
+
+                            <span class="projeto-status status-indisponivel">
+                                Indisponível temporariamente
+                            </span>
+
+                        </div>
+
+
+                        <h2>DataBrain Acervo</h2>
+
+
+                        <p class="projeto-descricao">
+                            Sistema de gerenciamento de bibliotecas
+                            escolares desenvolvido para modernizar
+                            processos administrativos, facilitar
+                            a organização do acervo e ampliar o
+                            acesso dos alunos à leitura.
+                        </p>
+
+
+                        <div class="projeto-funcionalidades">
+
+                            <h3>Principais funcionalidades</h3>
+
+                            <div class="perfis-acervo">
+
+                                <div class="perfil-acervo">
+
+                                    <strong>Administrador</strong>
+
+                                    <p>
+                                        Gerenciamento de escolas e
+                                        bibliotecários, além do
+                                        acompanhamento de indicadores
+                                        de alunos, empréstimos e unidades.
+                                    </p>
+
+                                </div>
+
+
+                                <div class="perfil-acervo">
+
+                                    <strong>Bibliotecário</strong>
+
+                                    <p>
+                                        Gerenciamento de alunos e livros,
+                                        registro de empréstimos, devoluções,
+                                        suspensões e consulta ao histórico.
+                                    </p>
+
+                                </div>
+
+
+                                <div class="perfil-acervo">
+
+                                    <strong>Aluno</strong>
+
+                                    <p>
+                                        Consulta ao histórico de livros
+                                        e empréstimos, realização de
+                                        devoluções e solicitação de
+                                        prorrogação de prazos.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="projeto-tecnologias">
+
+                            <h3>Tecnologias</h3>
+
+                            <div class="tecnologias-lista">
+
+                                <span>React</span>
+                                <span>TypeScript</span>
+                                <span>Vite</span>
+                                <span>CSS</span>
+                                <span>PostgreSQL</span>
+                                <span>Prisma ORM</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="projeto-rodape">
+
+                            <span class="projeto-participacao">
+                                Desenvolvimento colaborativo · Front-end e Back-end
+                            </span>
+
+                            <span class="projeto-observacao">
+                                Repositório privado
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </section>
 
         </section>
+
     </main>
 
+
+    <!-- VOLTAR AO INÍCIO -->
     <nav class="links">
-        <a href="../index.html" class="btn">Voltar ao início</a>
+
+        <a href="../index.html" class="btn">
+            Voltar ao início
+        </a>
+
     </nav>
 
+
+    <!-- REDES SOCIAIS -->
     <footer class="redes-sociais">
 
         <a href="https://www.linkedin.com/in/luis-henrique-2858383b5/"
            target="_blank"
            rel="noopener noreferrer">
-            <img src="../assets/icons/LinkDln.png" alt="Logo do LinkedIn">
+
+            <img src="../assets/icons/LinkDln.png"
+                 alt="">
+
             LinkedIn
+
         </a>
+
 
         <a href="https://github.com/Luish1824"
            target="_blank"
            rel="noopener noreferrer">
-            <img src="../assets/icons/GitHub.png" alt="Logo do GitHub">
+
+            <img src="../assets/icons/GitHub.png"
+                 alt="">
+
             GitHub
+
         </a>
 
     </footer>
